@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gizlilik Politikası — Dosya ve Belge</title>
+  <style>
+    :root{color-scheme:light dark;font-family:system-ui,-apple-system,sans-serif}
+    body{max-width:820px;margin:32px auto;padding:0 20px 64px;line-height:1.6}
+    nav{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+    nav button{padding:8px 14px;min-height:44px;border-radius:999px;border:1px solid rgba(128,128,128,.35);background:transparent;color:inherit;cursor:pointer;font:inherit}
+    nav button.active{background:#1565c0;color:#fff;border-color:#1565c0}
+    section[hidden]{display:none}
+    table{width:100%;border-collapse:collapse;margin:16px 0}
+    th,td{border:1px solid rgba(128,128,128,.25);padding:10px;text-align:start;vertical-align:top}
+  </style>
+</head>
+<body>
+  <nav aria-label="Dil / Language">
+    <button type="button" data-l="tr" class="active" onclick="showLang('tr')">Türkçe</button>
+    <button type="button" data-l="en" onclick="showLang('en')">English</button>
+    <button type="button" data-l="ar" onclick="showLang('ar')">العربية</button>
+    <button type="button" data-l="id" onclick="showLang('id')">Bahasa Indonesia</button>
+    <button type="button" data-l="ms" onclick="showLang('ms')">Bahasa Melayu</button>
+  </nav>
+
+  <section id="lang-tr" lang="tr">
+    <h1>Gizlilik Politikası — Dosya ve Belge</h1>
+    <p><strong>Son güncelleme: 30 Aralık 2026</strong></p>
+    <p>Dosya ve Belge, telefonunuzda çalışan bir belge okuyucu, düzenleyici ve dosya yöneticisidir. Bu sayfa Google Play sürümü içindir. Dosyalarınızı toplayan bir sunucumuz yoktur. Uygulamada reklam, kullanım izleme ve hesap açma yoktur; kişisel veri satılmaz.</p>
+    <h2>Telefonunuzda kalanlar</h2>
+    <ul>
+    <li>Ayarlar, son açılan dosyalar, etiketler, arama kaydı ve küçük resimler</li>
+    <li>Çöp kutusundaki dosyalar, şifreli kasa ve klasör kilidi</li>
+    <li>Akıllı Düzen’in belge tanıması, belge tarama ve metin tanıma</li>
+    <li>Hata kayıtları: kendiliğinden gönderilmez; yalnız siz “Paylaş”a basarsanız gider</li>
+    <li>Ayar yedeği (<code>Documents/DosyaVeBelge/ayar-yedegi.json</code>): parola ve PIN içermez. Telefonunuzda Google yedeği açıksa yalnız bu dosyanın bir kopyası kendi Google hesabınızın yedeğine girer.</li>
+    </ul>
+    <h2>Telefondan çıkanlar: yalnız sizin başlattığınız işler</h2>
+    <table>
+    <tr><th>İşlem</th><th>Nereye gider, ne gider?</th></tr>
+    <tr><td>Pro satın alma</td><td>Google Play. Yıllık üyelik ya da ömür boyu satın alma. Ödemeyi, denemeyi ve yenilemeyi Google işler; kart bilginizi görmeyiz.</td></tr>
+    <tr><td>Dosya gönderme</td><td>Seçtiğiniz cihaza, yerel ağ üzerinden. Bluetooth yalnız yakındaki cihazı bulmak için kullanılır; ekran açıkken cihaz adınız ve rastgele bir kimlik yayımlanır. Dosyalar bizim sunucumuzdan geçmez.</td></tr>
+    <tr><td>Paylaşma ve yazdırma</td><td>Seçtiğiniz uygulamaya ya da yazıcıya.</td></tr>
+    <tr><td>Ağ klasörleri</td><td>Bağlandığınız kendi sunucunuza. Bağlantı bilgileri telefonda şifreli durur.</td></tr>
+    <tr><td>Web sayfasını PDF yapma</td><td>Yazdığınız adres açılır; o site, tarayıcıda olduğu gibi internet (IP) adresinizi görür.</td></tr>
+    <tr><td>Çeviri dil paketi</td><td>Paket Mozilla’dan iner; çeviri telefonda yapılır, metniniz gönderilmez.</td></tr>
+    <tr><td>Görsel iyileştirme</td><td>Gereken dosya ilk kullanımda Google’ın model sunucusundan iner; fotoğrafınız gönderilmez.</td></tr>
+    <tr><td>Metin tanıma (Google ML Kit)</td><td>Tanıma telefonda yapılır. Kitaplık Google’a telefon modeli, uygulama sürümü, kurulum kimliği ve performans bilgisi gönderebilir; belge içeriği gönderilmez.</td></tr>
+    <tr><td>Hata ya da istek bildirme</td><td>Yazdığınız metin, uygulama ve Android sürümü ve isterseniz hata kaydı. Göndermeden önce tam metni görürsünüz, gönderen sizsiniz.</td></tr>
+    </table>
+    <p>Dosya indirilirken indirilen sunucu, her internet bağlantısında olduğu gibi IP adresinizi görür.</p>
+    <h2>İzinler</h2>
+    <ul>
+    <li><strong>Tüm dosyalara erişim:</strong> klasörlerinizi gezmek, taşımak ve düzenlemek için. Vermezseniz başka uygulamadan gelen dosyaları yine açabilirsiniz.</li>
+    <li><strong>Kamera:</strong> belge taramak ve karekod okumak için.</li>
+    <li><strong>Bildirim:</strong> uzun süren işlerin durumunu göstermek için.</li>
+    <li><strong>Bluetooth, yakındaki cihazlar, Wi‑Fi:</strong> yakındaki cihaza dosya göndermek için.</li>
+    <li><strong>Konum (yalnız Android 12 ve öncesi):</strong> Android yakındaki cihazı bulmak için ister; konumunuz okunmaz ve saklanmaz.</li>
+    <li><strong>Parmak izi ya da yüz:</strong> isteğe bağlı kilit için. Doğrulamayı Android yapar; bu bilgi uygulamaya verilmez.</li>
+    </ul>
+    <h2>Kişisel verileriniz ve haklarınız (KVKK aydınlatma metni)</h2>
+    <ul>
+    <li><strong>Veri sorumlusu:</strong> uygulamanın Google Play sayfasında adı ve iletişim bilgileri yazan geliştirici.</li>
+    <li><strong>Bize ulaşan veriler:</strong> dosyalarınız bize ulaşmaz. Yalnız bize yazarsanız e-posta adresiniz ve mesajınız; satın alırsanız Google Play’in gösterdiği sipariş bilgisi (sipariş numarası, ürün, ülke, tutar); Google Play’de bıraktığınız yorum ve Google Play’in ilettiği, kimliğinizi göstermeyen çökme bilgisi.</li>
+    <li><strong>Amaç ve hukuki sebep:</strong> satın almanızı sunmak (KVKK 5/2-c, sözleşmenin ifası); yasal kayıtları tutmak (5/2-ç, hukuki yükümlülük); sorunuzu yanıtlamak ve hataları gidermek (5/2-f, meşru menfaat). Reklam ya da profil çıkarma için kullanılmaz.</li>
+    <li><strong>Aktarım:</strong> e-posta ve satın alma Google’ın altyapısında işlenir, sunucuları yurt dışında olabilir. Yasal zorunluluk dışında başka kimseyle paylaşılmaz.</li>
+    <li><strong>Saklama:</strong> yazışmanız, talebiniz sonuçlanıp gerek kalmayınca silinir. Sipariş kayıtları yasaların istediği süre boyunca tutulur.</li>
+    <li><strong>Haklarınız (KVKK madde 11):</strong> verinizin işlenip işlenmediğini, amacını ve kime aktarıldığını öğrenme; düzeltilmesini ya da silinmesini ve bunun aktarılan kişilere bildirilmesini isteme; yalnız otomatik incelemeyle aleyhinize çıkan sonuca itiraz etme; zararınızın giderilmesini isteme.</li>
+    <li><strong>Başvuru:</strong> Google Play sayfasındaki geliştirici e-posta adresine yazın. En geç 30 gün içinde ücretsiz yanıtlanır. Yanıt yetersizse Kişisel Verileri Koruma Kurulu’na şikâyet edebilirsiniz.</li>
+    </ul>
+    <h2>Verilerinizi silme</h2>
+    <p><strong>Ayarlar → Gizlilik ve izinler → Geçmişi ve izleri sil</strong> geçmişi ve hata kayıtlarını; <strong>Ayarlar → Depolama ve başarım → Uygulamayı sıfırla</strong> ayar yedeği dahil bütün kayıtları siler. İkisi de dosyalarınıza dokunmaz. Uygulamayı kaldırmak da kendi verilerini siler, ama yıllık üyeliği iptal etmez: Google Play → Abonelikler.</p>
+    <h2>Çocuklar</h2>
+    <p>Uygulama çocuklara yönelik değildir ve bilerek çocuklardan veri toplamaz.</p>
+    <h2>İletişim</h2>
+    <p>Google Play mağaza sayfasındaki geliştirici e-posta adresine yazabilirsiniz. Bu metin değişirse yeni hâli ve tarihi burada yayımlanır.</p>
+  </section>
+
+  <section id="lang-en" lang="en" hidden>
+    <h1>Privacy Policy — Files &amp; Docs</h1>
+    <p><strong>Last updated: 30 December 2026</strong></p>
+    <p>Files &amp; Docs is a document reader, editor and file manager that runs on your phone. This page covers the Google Play version. We do not run a server that collects your files. The app has no ads, no usage tracking and no account; personal data is not sold.</p>
+    <h2>What stays on your phone</h2>
+    <ul>
+    <li>Settings, recent files, tags, search index and thumbnails</li>
+    <li>Files in the recycle bin, the encrypted vault and folder lock</li>
+    <li>Smart Organize recognition, document scanning and text recognition</li>
+    <li>Error logs: never sent automatically, only if you tap “Share”</li>
+    <li>Settings backup (<code>Documents/DosyaVeBelge/ayar-yedegi.json</code>): contains no passwords or PINs. If Google backup is on, a copy of this one file is included in the backup of your own Google account.</li>
+    </ul>
+    <h2>What leaves the phone: only what you start</h2>
+    <table>
+    <tr><th>Action</th><th>Where it goes and what is sent</th></tr>
+    <tr><td>Buying Pro</td><td>Google Play. Yearly subscription or lifetime purchase. Google handles payment, the free trial and renewal; we never see your card details.</td></tr>
+    <tr><td>Sending files</td><td>To the device you choose, over the local network. Bluetooth is only used to find nearby devices; while the screen is open your device name and a random ID are broadcast. Files do not pass through a server of ours.</td></tr>
+    <tr><td>Sharing and printing</td><td>To the app or printer you choose.</td></tr>
+    <tr><td>Network folders</td><td>To your own server. Connection details are stored encrypted on the phone.</td></tr>
+    <tr><td>Web page to PDF</td><td>The address you type is opened; that site sees your internet (IP) address, as in a browser.</td></tr>
+    <tr><td>Translation language pack</td><td>The pack is downloaded from Mozilla; translation runs on the phone and your text is not sent.</td></tr>
+    <tr><td>Image enhancement</td><td>The required file is downloaded from Google’s model server on first use; your photo is not sent.</td></tr>
+    <tr><td>Text recognition (Google ML Kit)</td><td>Recognition runs on the phone. The library may send Google the phone model, app version, an installation ID and performance data; document content is not sent.</td></tr>
+    <tr><td>Reporting a bug or request</td><td>The text you write, the app and Android version and, if you choose, the error log. You see the full text first and send it yourself.</td></tr>
+    </table>
+    <p>When a file is downloaded, the server it comes from sees your IP address, as with any internet connection.</p>
+    <h2>Permissions</h2>
+    <ul>
+    <li><strong>All files access:</strong> to browse, move and organize your folders. Without it you can still open files that come from other apps.</li>
+    <li><strong>Camera:</strong> to scan documents and read QR codes.</li>
+    <li><strong>Notifications:</strong> to show the progress of long tasks.</li>
+    <li><strong>Bluetooth, nearby devices, Wi‑Fi:</strong> to send files to a nearby device.</li>
+    <li><strong>Location (Android 12 and earlier only):</strong> Android requires it to find nearby devices; your location is not read or stored.</li>
+    <li><strong>Fingerprint or face:</strong> for the optional lock. Android does the check; this data is never given to the app.</li>
+    </ul>
+    <h2>Your personal data and your rights</h2>
+    <ul>
+    <li><strong>Data controller:</strong> the developer whose name and contact details are shown on the app’s Google Play page.</li>
+    <li><strong>Data that reaches us:</strong> your files never reach us. Only your email address and message if you write to us; the order details Google Play shows us if you buy (order number, product, country, amount); reviews you leave on Google Play; and crash information from Google Play that does not identify you.</li>
+    <li><strong>Purpose and legal basis:</strong> providing your purchase (performance of a contract); keeping legally required records (legal obligation); answering you and fixing errors (legitimate interest). It is not used for advertising or profiling.</li>
+    <li><strong>Transfers:</strong> email and purchases are processed on Google’s infrastructure, whose servers may be in other countries. Nothing is shared with anyone else unless the law requires it.</li>
+    <li><strong>Retention:</strong> your messages are deleted once your request is settled and they are no longer needed. Order records are kept for as long as the law requires.</li>
+    <li><strong>Your rights:</strong> under laws such as the GDPR and Türkiye’s KVKK (Article 11) you can ask whether your data is processed, get access to it, have it corrected or deleted, and object to its use.</li>
+    <li><strong>How to apply:</strong> write to the developer email address on the Google Play page. You get an answer free of charge within 30 days. You can also complain to your data protection authority.</li>
+    </ul>
+    <h2>Deleting your data</h2>
+    <p><strong>Settings → Privacy &amp; permissions → Clear history and traces</strong> deletes history and error logs; <strong>Settings → Storage &amp; performance → Reset the app</strong> deletes everything the app stores, including the settings backup. Neither touches your files. Uninstalling also deletes the app’s own data but does not cancel a yearly subscription: Google Play → Subscriptions.</p>
+    <h2>Children</h2>
+    <p>The app is not directed at children and does not knowingly collect data from children.</p>
+    <h2>Contact</h2>
+    <p>Write to the developer email address shown on the Google Play store page. If this text changes, the new version and its date are published here.</p>
+  </section>
+
+  <section id="lang-ar" lang="ar" dir="rtl" hidden>
+    <h1>سياسة الخصوصية — الملفات والمستندات</h1>
+    <p><strong>آخر تحديث: 30 ديسمبر 2026</strong></p>
+    <p>هذا التطبيق قارئ ومحرّر للمستندات ومدير ملفات يعمل على هاتفك. تخص هذه الصفحة إصدار Google Play. ليس لدينا خادم يجمع ملفاتك. لا إعلانات في التطبيق ولا تتبّع للاستخدام ولا حساب، ولا تُباع البيانات الشخصية.</p>
+    <h2>ما يبقى على هاتفك</h2>
+    <ul>
+    <li>الإعدادات والملفات الأخيرة والوسوم وفهرس البحث والصور المصغّرة</li>
+    <li>ملفات سلة المحذوفات والخزنة المشفّرة وقفل المجلدات</li>
+    <li>التعرّف في التنظيم الذكي ومسح المستندات والتعرّف على النص</li>
+    <li>سجلات الأخطاء: لا تُرسل تلقائيًا، بل فقط إذا ضغطت «مشاركة»</li>
+    <li>نسخة الإعدادات (<code>Documents/DosyaVeBelge/ayar-yedegi.json</code>): لا تحتوي على كلمات مرور أو رموز PIN. إذا كان نسخ Google الاحتياطي مفعّلًا، تُضاف نسخة من هذا الملف وحده إلى حسابك.</li>
+    </ul>
+    <h2>ما يغادر الهاتف: فقط ما تبدؤه أنت</h2>
+    <table>
+    <tr><th>الإجراء</th><th>إلى أين وماذا يُرسل</th></tr>
+    <tr><td>شراء Pro</td><td>Google Play. اشتراك سنوي أو شراء مدى الحياة. تتولى Google الدفع والفترة التجريبية والتجديد، ولا نرى بيانات بطاقتك.</td></tr>
+    <tr><td>إرسال الملفات</td><td>إلى الجهاز الذي تختاره عبر الشبكة المحلية. يُستخدم البلوتوث فقط للعثور على الأجهزة القريبة؛ ويُبث اسم جهازك ومعرّف عشوائي أثناء فتح الشاشة. لا تمر الملفات عبر خادم لنا.</td></tr>
+    <tr><td>المشاركة والطباعة</td><td>إلى التطبيق أو الطابعة التي تختارها.</td></tr>
+    <tr><td>مجلدات الشبكة</td><td>إلى خادمك الخاص. تُحفظ بيانات الاتصال مشفّرة على الهاتف.</td></tr>
+    <tr><td>تحويل صفحة ويب إلى PDF</td><td>يُفتح العنوان الذي تكتبه، ويرى ذلك الموقع عنوان الإنترنت (IP) الخاص بك كما في المتصفح.</td></tr>
+    <tr><td>حزمة لغة الترجمة</td><td>تُنزّل من Mozilla، وتتم الترجمة على الهاتف دون إرسال نصك.</td></tr>
+    <tr><td>تحسين الصور</td><td>يُنزّل الملف اللازم من خادم نماذج Google عند أول استخدام، ولا تُرسل صورتك.</td></tr>
+    <tr><td>التعرّف على النص (Google ML Kit)</td><td>يتم التعرّف على الهاتف. قد ترسل المكتبة إلى Google طراز الهاتف وإصدار التطبيق ومعرّف التثبيت وبيانات الأداء، دون محتوى المستندات.</td></tr>
+    <tr><td>الإبلاغ عن خطأ أو طلب</td><td>النص الذي تكتبه وإصدار التطبيق وAndroid، وسجل الأخطاء إن أردت. ترى النص كاملًا أولًا وترسله بنفسك.</td></tr>
+    </table>
+    <p>عند تنزيل ملف يرى الخادم المصدر عنوان IP الخاص بك كما في أي اتصال بالإنترنت.</p>
+    <h2>الأذونات</h2>
+    <ul>
+    <li><strong>الوصول إلى جميع الملفات:</strong> لتصفّح مجلداتك ونقلها وتنظيمها. من دونه يمكنك فتح الملفات القادمة من تطبيقات أخرى.</li>
+    <li><strong>الكاميرا:</strong> لمسح المستندات وقراءة رموز QR.</li>
+    <li><strong>الإشعارات:</strong> لعرض تقدّم المهام الطويلة.</li>
+    <li><strong>البلوتوث والأجهزة القريبة وWi‑Fi:</strong> لإرسال الملفات إلى جهاز قريب.</li>
+    <li><strong>الموقع (Android 12 والأقدم فقط):</strong> يطلبه Android للعثور على الأجهزة القريبة، ولا يُقرأ موقعك ولا يُحفظ.</li>
+    <li><strong>البصمة أو الوجه:</strong> للقفل الاختياري. يتحقق Android منها ولا تُعطى للتطبيق.</li>
+    </ul>
+    <h2>بياناتك الشخصية وحقوقك</h2>
+    <ul>
+    <li><strong>المسؤول عن البيانات:</strong> المطوّر الذي يظهر اسمه وبيانات التواصل معه في صفحة التطبيق على Google Play.</li>
+    <li><strong>البيانات التي تصل إلينا:</strong> ملفاتك لا تصل إلينا أبدًا. فقط بريدك ورسالتك إذا راسلتنا؛ وتفاصيل الطلب التي تعرضها Google Play إذا اشتريت (رقم الطلب والمنتج والبلد والمبلغ)؛ والمراجعات التي تكتبها على Google Play؛ ومعلومات الأعطال من Google Play التي لا تكشف هويتك.</li>
+    <li><strong>الغرض والأساس القانوني:</strong> تقديم ما اشتريته (تنفيذ العقد)؛ وحفظ السجلات المطلوبة قانونًا (التزام قانوني)؛ والرد عليك وإصلاح الأخطاء (مصلحة مشروعة). لا تُستخدم للإعلانات أو لإنشاء ملفات تعريف.</li>
+    <li><strong>النقل:</strong> يُعالَج البريد والشراء على بنية Google التحتية وقد تكون خوادمها في بلدان أخرى. لا يُشارك شيء مع غيرها إلا إذا ألزم القانون بذلك.</li>
+    <li><strong>مدة الحفظ:</strong> تُحذف رسائلك بعد إنهاء طلبك وزوال الحاجة إليها. تُحفظ سجلات الطلبات للمدة التي يفرضها القانون.</li>
+    <li><strong>حقوقك:</strong> بموجب قوانين مثل GDPR وقانون KVKK التركي (المادة 11) يمكنك أن تسأل هل تُعالَج بياناتك، وأن تطّلع عليها، وأن تطلب تصحيحها أو حذفها، وأن تعترض على استخدامها.</li>
+    <li><strong>تقديم الطلب:</strong> راسل بريد المطوّر في صفحة Google Play. تتلقى ردًا مجانيًا خلال 30 يومًا. ويمكنك أيضًا تقديم شكوى إلى هيئة حماية البيانات لديك.</li>
+    </ul>
+    <h2>حذف بياناتك</h2>
+    <p><strong>الإعدادات ← الخصوصية والأذونات ← محو السجل والآثار</strong> يحذف السجل وسجلات الأخطاء؛ و<strong>الإعدادات ← التخزين والأداء ← إعادة ضبط التطبيق</strong> يحذف كل ما يخزّنه التطبيق بما فيه نسخة الإعدادات. كلاهما لا يمس ملفاتك. إزالة التطبيق تحذف بياناته أيضًا لكنها لا تلغي الاشتراك السنوي: Google Play ← الاشتراكات.</p>
+    <h2>الأطفال</h2>
+    <p>التطبيق غير موجّه للأطفال ولا يجمع بياناتهم عن علم.</p>
+    <h2>التواصل</h2>
+    <p>راسل عنوان بريد المطوّر الظاهر في صفحة Google Play. إذا تغيّر هذا النص تُنشر النسخة الجديدة وتاريخها هنا.</p>
+  </section>
+
+  <section id="lang-id" lang="id" hidden>
+    <h1>Kebijakan Privasi — Berkas &amp; Dokumen</h1>
+    <p><strong>Pembaruan terakhir: 30 Desember 2026</strong></p>
+    <p>Berkas &amp; Dokumen adalah pembaca dan penyunting dokumen serta pengelola berkas yang berjalan di ponsel Anda. Halaman ini berlaku untuk versi Google Play. Kami tidak memiliki server yang mengumpulkan berkas Anda. Aplikasi ini tanpa iklan, tanpa pelacakan penggunaan, dan tanpa akun; data pribadi tidak dijual.</p>
+    <h2>Yang tetap di ponsel</h2>
+    <ul>
+    <li>Pengaturan, berkas terbaru, tag, indeks pencarian, dan gambar mini</li>
+    <li>Berkas di tempat sampah, brankas terenkripsi, dan kunci folder</li>
+    <li>Pengenalan pada Penataan pintar, pemindaian dokumen, dan pengenalan teks</li>
+    <li>Log kesalahan: tidak pernah dikirim otomatis, hanya bila Anda mengetuk “Bagikan”</li>
+    <li>Cadangan pengaturan (<code>Documents/DosyaVeBelge/ayar-yedegi.json</code>): tanpa kata sandi atau PIN. Jika cadangan Google aktif, salinan satu berkas ini masuk ke cadangan akun Google Anda sendiri.</li>
+    </ul>
+    <h2>Yang keluar dari ponsel: hanya yang Anda mulai</h2>
+    <table>
+    <tr><th>Tindakan</th><th>Ke mana dan apa yang dikirim</th></tr>
+    <tr><td>Membeli Pro</td><td>Google Play. Langganan tahunan atau pembelian seumur hidup. Google menangani pembayaran, uji coba gratis, dan perpanjangan; kami tidak melihat data kartu Anda.</td></tr>
+    <tr><td>Mengirim berkas</td><td>Ke perangkat pilihan Anda lewat jaringan lokal. Bluetooth hanya dipakai untuk menemukan perangkat terdekat; selama layar terbuka, nama perangkat dan ID acak dipancarkan. Berkas tidak melewati server kami.</td></tr>
+    <tr><td>Berbagi dan mencetak</td><td>Ke aplikasi atau printer pilihan Anda.</td></tr>
+    <tr><td>Folder jaringan</td><td>Ke server Anda sendiri. Detail koneksi disimpan terenkripsi di ponsel.</td></tr>
+    <tr><td>Halaman web ke PDF</td><td>Alamat yang Anda ketik dibuka; situs itu melihat alamat internet (IP) Anda, seperti di peramban.</td></tr>
+    <tr><td>Paket bahasa terjemahan</td><td>Diunduh dari Mozilla; terjemahan berjalan di ponsel dan teks Anda tidak dikirim.</td></tr>
+    <tr><td>Peningkatan gambar</td><td>Berkas yang diperlukan diunduh dari server model Google saat pertama dipakai; foto Anda tidak dikirim.</td></tr>
+    <tr><td>Pengenalan teks (Google ML Kit)</td><td>Pengenalan berjalan di ponsel. Pustaka dapat mengirim model ponsel, versi aplikasi, ID instalasi, dan data kinerja ke Google; isi dokumen tidak dikirim.</td></tr>
+    <tr><td>Melaporkan bug atau permintaan</td><td>Teks yang Anda tulis, versi aplikasi dan Android, serta log kesalahan bila Anda mau. Anda melihat teks lengkapnya dahulu dan mengirimnya sendiri.</td></tr>
+    </table>
+    <p>Saat berkas diunduh, server asalnya melihat alamat IP Anda, seperti pada setiap koneksi internet.</p>
+    <h2>Izin</h2>
+    <ul>
+    <li><strong>Akses semua berkas:</strong> untuk menelusuri, memindahkan, dan menata folder. Tanpanya Anda tetap bisa membuka berkas dari aplikasi lain.</li>
+    <li><strong>Kamera:</strong> untuk memindai dokumen dan membaca kode QR.</li>
+    <li><strong>Notifikasi:</strong> untuk menampilkan kemajuan tugas panjang.</li>
+    <li><strong>Bluetooth, perangkat terdekat, Wi‑Fi:</strong> untuk mengirim berkas ke perangkat terdekat.</li>
+    <li><strong>Lokasi (hanya Android 12 dan sebelumnya):</strong> diwajibkan Android untuk menemukan perangkat terdekat; lokasi Anda tidak dibaca atau disimpan.</li>
+    <li><strong>Sidik jari atau wajah:</strong> untuk kunci opsional. Android yang memeriksa; data ini tidak diberikan ke aplikasi.</li>
+    </ul>
+    <h2>Data pribadi dan hak Anda</h2>
+    <ul>
+    <li><strong>Pengendali data:</strong> pengembang yang nama dan kontaknya tercantum di halaman Google Play aplikasi ini.</li>
+    <li><strong>Data yang sampai kepada kami:</strong> berkas Anda tidak pernah sampai kepada kami. Hanya alamat email dan pesan jika Anda menulis kepada kami; rincian pesanan yang ditampilkan Google Play jika Anda membeli (nomor pesanan, produk, negara, jumlah); ulasan Anda di Google Play; dan informasi kerusakan dari Google Play yang tidak mengungkap identitas Anda.</li>
+    <li><strong>Tujuan dan dasar hukum:</strong> menyediakan pembelian Anda (pelaksanaan kontrak); menyimpan catatan yang diwajibkan hukum (kewajiban hukum); menjawab Anda dan memperbaiki kesalahan (kepentingan yang sah). Tidak dipakai untuk iklan atau pembuatan profil.</li>
+    <li><strong>Transfer:</strong> email dan pembelian diproses di infrastruktur Google yang servernya dapat berada di negara lain. Tidak ada yang dibagikan kepada pihak lain kecuali diwajibkan hukum.</li>
+    <li><strong>Penyimpanan:</strong> pesan Anda dihapus setelah permintaan selesai dan tidak lagi diperlukan. Catatan pesanan disimpan selama diwajibkan hukum.</li>
+    <li><strong>Hak Anda:</strong> berdasarkan hukum seperti UU PDP Indonesia, GDPR, dan KVKK Türkiye, Anda dapat menanyakan apakah data Anda diproses, mengaksesnya, meminta perbaikan atau penghapusan, dan menolak penggunaannya.</li>
+    <li><strong>Cara mengajukan:</strong> tulis ke email pengembang di halaman Google Play. Anda mendapat jawaban gratis dalam 30 hari. Anda juga dapat mengadu ke otoritas pelindungan data.</li>
+    </ul>
+    <h2>Menghapus data</h2>
+    <p><strong>Pengaturan → Privasi &amp; izin → Hapus riwayat dan jejak</strong> menghapus riwayat dan log kesalahan; <strong>Pengaturan → Penyimpanan &amp; kinerja → Reset aplikasi</strong> menghapus semua data aplikasi termasuk cadangan pengaturan. Keduanya tidak menyentuh berkas Anda. Menghapus aplikasi juga menghapus datanya, tetapi tidak membatalkan langganan tahunan: Google Play → Langganan.</p>
+    <h2>Anak-anak</h2>
+    <p>Aplikasi ini tidak ditujukan untuk anak-anak dan tidak dengan sengaja mengumpulkan data anak.</p>
+    <h2>Kontak</h2>
+    <p>Tulis ke alamat email pengembang di halaman Google Play. Jika teks ini berubah, versi baru dan tanggalnya diterbitkan di sini.</p>
+  </section>
+
+  <section id="lang-ms" lang="ms" hidden>
+    <h1>Dasar Privasi — Fail &amp; Dokumen</h1>
+    <p><strong>Kemas kini terakhir: 30 Disember 2026</strong></p>
+    <p>Fail &amp; Dokumen ialah pembaca dan penyunting dokumen serta pengurus fail yang berjalan pada telefon anda. Halaman ini untuk versi Google Play. Kami tidak mempunyai pelayan yang mengumpul fail anda. Aplikasi ini tanpa iklan, tanpa penjejakan penggunaan dan tanpa akaun; data peribadi tidak dijual.</p>
+    <h2>Yang kekal pada telefon</h2>
+    <ul>
+    <li>Tetapan, fail terkini, tag, indeks carian dan imej kecil</li>
+    <li>Fail dalam tong sampah, peti besi disulitkan dan kunci folder</li>
+    <li>Pengecaman Susunan pintar, imbasan dokumen dan pengecaman teks</li>
+    <li>Log ralat: tidak pernah dihantar secara automatik, hanya jika anda mengetik “Kongsi”</li>
+    <li>Sandaran tetapan (<code>Documents/DosyaVeBelge/ayar-yedegi.json</code>): tanpa kata laluan atau PIN. Jika sandaran Google dihidupkan, salinan satu fail ini dimasukkan dalam sandaran akaun Google anda sendiri.</li>
+    </ul>
+    <h2>Yang keluar dari telefon: hanya yang anda mulakan</h2>
+    <table>
+    <tr><th>Tindakan</th><th>Ke mana dan apa yang dihantar</th></tr>
+    <tr><td>Membeli Pro</td><td>Google Play. Langganan tahunan atau pembelian seumur hidup. Google mengendalikan bayaran, percubaan percuma dan pembaharuan; kami tidak melihat butiran kad anda.</td></tr>
+    <tr><td>Menghantar fail</td><td>Ke peranti pilihan anda melalui rangkaian tempatan. Bluetooth hanya digunakan untuk mencari peranti berdekatan; semasa skrin dibuka, nama peranti dan ID rawak disiarkan. Fail tidak melalui pelayan kami.</td></tr>
+    <tr><td>Berkongsi dan mencetak</td><td>Ke aplikasi atau pencetak pilihan anda.</td></tr>
+    <tr><td>Folder rangkaian</td><td>Ke pelayan anda sendiri. Butiran sambungan disimpan secara disulitkan pada telefon.</td></tr>
+    <tr><td>Halaman web ke PDF</td><td>Alamat yang anda taip dibuka; laman itu melihat alamat internet (IP) anda, seperti dalam pelayar.</td></tr>
+    <tr><td>Pek bahasa terjemahan</td><td>Dimuat turun daripada Mozilla; terjemahan berjalan pada telefon dan teks anda tidak dihantar.</td></tr>
+    <tr><td>Peningkatan imej</td><td>Fail yang diperlukan dimuat turun daripada pelayan model Google pada penggunaan pertama; foto anda tidak dihantar.</td></tr>
+    <tr><td>Pengecaman teks (Google ML Kit)</td><td>Pengecaman berjalan pada telefon. Pustaka mungkin menghantar model telefon, versi aplikasi, ID pemasangan dan data prestasi kepada Google; kandungan dokumen tidak dihantar.</td></tr>
+    <tr><td>Melaporkan ralat atau permintaan</td><td>Teks yang anda tulis, versi aplikasi dan Android, serta log ralat jika anda mahu. Anda melihat teks penuh dahulu dan menghantarnya sendiri.</td></tr>
+    </table>
+    <p>Apabila fail dimuat turun, pelayan asalnya melihat alamat IP anda, seperti pada setiap sambungan internet.</p>
+    <h2>Kebenaran</h2>
+    <ul>
+    <li><strong>Akses semua fail:</strong> untuk melayari, memindah dan menyusun folder. Tanpanya anda masih boleh membuka fail daripada aplikasi lain.</li>
+    <li><strong>Kamera:</strong> untuk mengimbas dokumen dan membaca kod QR.</li>
+    <li><strong>Pemberitahuan:</strong> untuk menunjukkan kemajuan tugas panjang.</li>
+    <li><strong>Bluetooth, peranti berdekatan, Wi‑Fi:</strong> untuk menghantar fail ke peranti berdekatan.</li>
+    <li><strong>Lokasi (Android 12 dan lebih awal sahaja):</strong> dikehendaki Android untuk mencari peranti berdekatan; lokasi anda tidak dibaca atau disimpan.</li>
+    <li><strong>Cap jari atau wajah:</strong> untuk kunci pilihan. Android membuat semakan; data ini tidak diberikan kepada aplikasi.</li>
+    </ul>
+    <h2>Data peribadi dan hak anda</h2>
+    <ul>
+    <li><strong>Pengawal data:</strong> pembangun yang nama dan maklumat hubungannya dipaparkan pada halaman Google Play aplikasi ini.</li>
+    <li><strong>Data yang sampai kepada kami:</strong> fail anda tidak pernah sampai kepada kami. Hanya alamat e-mel dan mesej jika anda menulis kepada kami; butiran pesanan yang ditunjukkan Google Play jika anda membeli (nombor pesanan, produk, negara, jumlah); ulasan anda di Google Play; dan maklumat ranap daripada Google Play yang tidak mendedahkan identiti anda.</li>
+    <li><strong>Tujuan dan asas undang-undang:</strong> menyediakan pembelian anda (pelaksanaan kontrak); menyimpan rekod yang diwajibkan undang-undang (kewajipan undang-undang); menjawab anda dan membaiki ralat (kepentingan sah). Tidak digunakan untuk iklan atau pemprofilan.</li>
+    <li><strong>Pemindahan:</strong> e-mel dan pembelian diproses pada infrastruktur Google yang pelayannya mungkin berada di negara lain. Tiada apa-apa dikongsi dengan pihak lain kecuali dikehendaki undang-undang.</li>
+    <li><strong>Penyimpanan:</strong> mesej anda dipadam selepas permintaan selesai dan tidak lagi diperlukan. Rekod pesanan disimpan selama yang dikehendaki undang-undang.</li>
+    <li><strong>Hak anda:</strong> di bawah undang-undang seperti PDPA Malaysia, GDPR dan KVKK Türkiye, anda boleh bertanya sama ada data anda diproses, mengaksesnya, meminta pembetulan atau pemadaman, dan membantah penggunaannya.</li>
+    <li><strong>Cara memohon:</strong> tulis ke e-mel pembangun pada halaman Google Play. Anda mendapat jawapan percuma dalam 30 hari. Anda juga boleh mengadu kepada pihak berkuasa perlindungan data.</li>
+    </ul>
+    <h2>Memadam data</h2>
+    <p><strong>Tetapan → Privasi &amp; kebenaran → Padam sejarah dan jejak</strong> memadam sejarah dan log ralat; <strong>Tetapan → Storan &amp; prestasi → Tetapkan semula aplikasi</strong> memadam semua data aplikasi termasuk sandaran tetapan. Kedua-duanya tidak menyentuh fail anda. Menyahpasang aplikasi juga memadam datanya, tetapi tidak membatalkan langganan tahunan: Google Play → Langganan.</p>
+    <h2>Kanak-kanak</h2>
+    <p>Aplikasi ini tidak ditujukan kepada kanak-kanak dan tidak sengaja mengumpul data kanak-kanak.</p>
+    <h2>Hubungi</h2>
+    <p>Tulis ke alamat e-mel pembangun pada halaman Google Play. Jika teks ini berubah, versi baharu dan tarikhnya diterbitkan di sini.</p>
+  </section>
+
+  <script>
+    function showLang(code) {
+      document.querySelectorAll('section[id^="lang-"]').forEach(el => { el.hidden = el.id !== 'lang-' + code; });
+      document.querySelectorAll('nav button').forEach(b => b.classList.toggle('active', b.dataset.l === code));
+      document.documentElement.lang = code;
+    }
+    const want = (location.hash.slice(1) || navigator.language || 'tr').slice(0, 2);
+    if (document.getElementById('lang-' + want)) showLang(want);
+  </script>
+</body>
+</html>

@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Veri Silme — Dosya ve Belge</title>
+  <style>
+    :root{color-scheme:light dark;font-family:system-ui,-apple-system,sans-serif}
+    body{max-width:820px;margin:32px auto;padding:0 20px 64px;line-height:1.6}
+    nav{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+    nav button{padding:8px 14px;min-height:44px;border-radius:999px;border:1px solid rgba(128,128,128,.35);background:transparent;color:inherit;cursor:pointer;font:inherit}
+    nav button.active{background:#1565c0;color:#fff;border-color:#1565c0}
+    section[hidden]{display:none}
+    table{width:100%;border-collapse:collapse;margin:16px 0}
+    th,td{border:1px solid rgba(128,128,128,.25);padding:10px;text-align:start;vertical-align:top}
+  </style>
+</head>
+<body>
+  <nav aria-label="Dil / Language">
+    <button type="button" data-l="tr" class="active" onclick="showLang('tr')">Türkçe</button>
+    <button type="button" data-l="en" onclick="showLang('en')">English</button>
+    <button type="button" data-l="ar" onclick="showLang('ar')">العربية</button>
+    <button type="button" data-l="id" onclick="showLang('id')">Bahasa Indonesia</button>
+    <button type="button" data-l="ms" onclick="showLang('ms')">Bahasa Melayu</button>
+  </nav>
+
+  <section id="lang-tr" lang="tr">
+    <h1>Veri Silme — Dosya ve Belge</h1>
+    <p>Uygulamada hesap açılmaz ve verileriniz bir sunucumuzda tutulmaz. Uygulamanın telefonunuzdaki kayıtlarını şöyle silebilirsiniz:</p>
+    <ol>
+      <li><strong>Ayarlar → Gizlilik ve izinler → Geçmişi ve izleri sil</strong><br>Açılan dosya geçmişini, arama kaydını ve hata kayıtlarını siler.</li>
+      <li><strong>Ayarlar → Depolama ve başarım → Uygulamayı sıfırla</strong><br>Ayarlar ve ayar yedeği dahil uygulamanın bütün kayıtlarını siler.</li>
+      <li><strong>Uygulamayı kaldırmak</strong><br>Uygulamanın kendi verilerini siler. Ayar yedeğini de silmek için önce uygulamayı sıfırlayın.</li>
+    </ol>
+    <p>Bu işlemler belgelerinize ve fotoğraflarınıza dokunmaz.</p>
+    <p>Yıllık Pro aboneliğiniz varsa uygulamayı kaldırmak onu iptal etmez; Google Play’deki abonelikler sayfasından iptal edin. Satın alma kaydınız Google hesabınızda durur. Sorularınız için Google Play mağaza sayfasındaki geliştirici e-posta adresine yazabilirsiniz.</p>
+  </section>
+
+  <section id="lang-en" lang="en" hidden>
+    <h1>Data Deletion — Files &amp; Docs</h1>
+    <p>The app has no accounts and your data is not kept on a server of ours. To delete what the app stores on your phone:</p>
+    <ol>
+      <li><strong>Settings → Privacy &amp; permissions → Clear history and traces</strong><br>Deletes file history, search records and error logs.</li>
+      <li><strong>Settings → Storage &amp; performance → Reset the app</strong><br>Deletes everything the app stores, including settings and the settings backup.</li>
+      <li><strong>Uninstall the app</strong><br>Deletes the app’s private data. To delete the settings backup too, reset the app first.</li>
+    </ol>
+    <p>None of these touch your documents or photos.</p>
+    <p>If you have a yearly Pro subscription, uninstalling the app does not cancel it; cancel it on the subscriptions page in Google Play. Your purchase record stays in your Google account. For questions, write to the developer email address on the Google Play store page.</p>
+  </section>
+
+  <section id="lang-ar" lang="ar" dir="rtl" hidden>
+    <h1>حذف البيانات — الملفات والمستندات</h1>
+    <p>لا توجد حسابات في التطبيق ولا تُحفظ بياناتك على خادم لنا. لحذف ما يخزّنه التطبيق على هاتفك:</p>
+    <ol>
+      <li><strong>الإعدادات ← الخصوصية والأذونات ← محو السجل والآثار</strong><br>يحذف سجل الملفات والبحث وسجلات الأخطاء.</li>
+      <li><strong>الإعدادات ← التخزين والأداء ← إعادة ضبط التطبيق</strong><br>يحذف كل ما يخزّنه التطبيق، بما في ذلك الإعدادات ونسختها الاحتياطية.</li>
+      <li><strong>إزالة التطبيق</strong><br>تحذف بيانات التطبيق الخاصة. لحذف نسخة الإعدادات أيضًا، أعد ضبط التطبيق أولًا.</li>
+    </ol>
+    <p>لا تمس هذه الخطوات مستنداتك أو صورك.</p>
+    <p>إذا كان لديك اشتراك Pro سنوي فإن إزالة التطبيق لا تلغيه؛ ألغه من صفحة الاشتراكات في Google Play. يبقى سجل الشراء في حسابك على Google. للأسئلة راسل بريد المطوّر في صفحة Google Play.</p>
+  </section>
+
+  <section id="lang-id" lang="id" hidden>
+    <h1>Penghapusan Data — Berkas &amp; Dokumen</h1>
+    <p>Aplikasi ini tidak memiliki akun dan data Anda tidak disimpan di server kami. Untuk menghapus data aplikasi di ponsel:</p>
+    <ol>
+      <li><strong>Pengaturan → Privasi &amp; izin → Hapus riwayat dan jejak</strong><br>Menghapus riwayat berkas, catatan pencarian, dan log kesalahan.</li>
+      <li><strong>Pengaturan → Penyimpanan &amp; kinerja → Reset aplikasi</strong><br>Menghapus semua data aplikasi, termasuk pengaturan dan cadangannya.</li>
+      <li><strong>Hapus instalasi aplikasi</strong><br>Menghapus data pribadi aplikasi. Untuk menghapus cadangan pengaturan juga, reset aplikasi lebih dahulu.</li>
+    </ol>
+    <p>Langkah ini tidak menyentuh dokumen atau foto Anda.</p>
+    <p>Jika Anda berlangganan Pro tahunan, menghapus aplikasi tidak membatalkannya; batalkan di halaman langganan Google Play. Catatan pembelian tetap ada di akun Google Anda. Untuk pertanyaan, tulis ke email pengembang di halaman Google Play.</p>
+  </section>
+
+  <section id="lang-ms" lang="ms" hidden>
+    <h1>Pemadaman Data — Fail &amp; Dokumen</h1>
+    <p>Aplikasi ini tidak mempunyai akaun dan data anda tidak disimpan pada pelayan kami. Untuk memadam data aplikasi pada telefon:</p>
+    <ol>
+      <li><strong>Tetapan → Privasi &amp; kebenaran → Padam sejarah dan jejak</strong><br>Memadam sejarah fail, rekod carian dan log ralat.</li>
+      <li><strong>Tetapan → Storan &amp; prestasi → Tetapkan semula aplikasi</strong><br>Memadam semua data aplikasi, termasuk tetapan dan sandarannya.</li>
+      <li><strong>Nyahpasang aplikasi</strong><br>Memadam data peribadi aplikasi. Untuk memadam sandaran tetapan juga, tetapkan semula aplikasi dahulu.</li>
+    </ol>
+    <p>Langkah ini tidak menyentuh dokumen atau foto anda.</p>
+    <p>Jika anda melanggan Pro tahunan, menyahpasang aplikasi tidak membatalkannya; batalkan di halaman langganan Google Play. Rekod pembelian kekal dalam akaun Google anda. Untuk soalan, tulis ke e-mel pembangun pada halaman Google Play.</p>
+  </section>
+
+  <script>
+    function showLang(code) {
+      document.querySelectorAll('section[id^="lang-"]').forEach(el => { el.hidden = el.id !== 'lang-' + code; });
+      document.querySelectorAll('nav button').forEach(b => b.classList.toggle('active', b.dataset.l === code));
+      document.documentElement.lang = code;
+    }
+    const want = (location.hash.slice(1) || navigator.language || 'tr').slice(0, 2);
+    if (document.getElementById('lang-' + want)) showLang(want);
+  </script>
+</body>
+</html>
